@@ -1,0 +1,46 @@
+﻿SIGLA;SIGNIFICADO
+M-L1;Linha 1 - Manhã
+T-L1;Linha 1 - Tarde
+M-L2;Linha 2 - Manhã
+T-L2;Linha 2 - Tarde
+M-L3;Linha 3 - Manhã
+T-L3;Linha 3 - Tarde
+M-Al;Alergologia - Manhã
+T-Al;Alergologia - Tarde
+I-Al;Alergologia - Intermédio
+M-El;Eletroforeses - Manhã
+T-El;Eletroforeses - Intermédio
+I-El;Eletroforeses - Tarde
+M-Hem;Hematologia - Manhã
+T-Hem;Hematologia - Tarde
+I-Hem;Hematologia - Intermédio
+M-Ur;Urinas - Manhã
+T-Ur;urinas - Tarde
+M-Pre;Preanalítico - Manhã
+T-Pre;Preanalítico - Tarde
+M-AEQ;Avaliação Externa da Qualidade - Manhã        
+T-AEQ;Avaliação Externa da Qualidade - Tarde
+M-Apoio;Outras tarefas - Manhã
+T-Apoio;Outras tarefas - Tarde
+T-FI;Formação Interna - Tarde
+M-FI;Formação Interna - Manhã
+M-Stocks;Stocks - Manhã
+T-Stocks;Stocks - Tarde 
+T-L1-FI;Linha 1 - Tarde - Formação Interna
+M-L2-FI;Linha 2 - Manhã - Formação Interna
+T-L2-FI;Linha 2 - Tarde - Formação Interna
+M-L3-FI;Linha 3 - Manhã - Formação Interna
+T-L3-FI;Linha 3 - Tarde - Formação Interna
+M-Al-FI;Alergologia - Manhã - Formação Interna
+T-Al-FI;Alergologia - Tarde - Formação Interna
+I-Al-FI;Alergologia - Intermédio - Formação Interna
+M-El-FI;Eletroforeses - Manhã - Formação Interna
+T-El-FI;Eletroforeses - Intermédio - Formação Interna
+I-El-FI;Eletroforeses - Tarde - Formação Interna
+M-Hem-FI;Hematologia - Manhã - Formação Interna
+T-Hem-FI;Hematologia - Tarde - Formação Interna
+I-Hem-FI;Hematologia - Intermédio - Formação Interna
+M-Ur-FI;Urinas - Manhã - Formação Interna
+T-Ur-FI;urinas - Tarde - Formação Interna
+M-Pre-FI;Preanalítico - Manhã - Formação Interna
+T-Pre-FI;Preanalítico - Tarde - Formação Interna

@@ -1,0 +1,62 @@
+.
+├── __init__.py
+├── .env
+├── app
+│   └── week_view.py
+├── app.py
+├── config
+│   ├── config_turnos_essenciais.py
+│   └── verificar_turnos.py
+├── db
+│   ├── __init__.py
+│   ├── database.py
+│   ├── models
+│   │   ├── __init__.py
+│   │   ├── area.py
+│   │   ├── base.py
+│   │   ├── calendar_event.py
+│   │   ├── employee.py
+│   │   ├── event_type_old.py
+│   │   ├── eventos_especiais.py
+│   │   ├── period.py
+│   │   └── shift_template.py
+│   ├── models.py
+│   └── utils.py
+├── estrutura_projeto.txt
+├── limpar_eventos_turnos.py
+├── logic
+│   ├── __init__.py
+│   └── validacao_turnos.py
+├── main.py
+├── pages
+│   ├── __init__.py
+│   ├── atribuir_eventos.py
+│   ├── colaboradores.py
+│   ├── dashboard_Stats.py
+│   ├── dashboard.py
+│   ├── eventos_especiais.py
+│   ├── feriados_automaticos.py
+│   ├── global_view.py
+│   ├── resumo_colaborador.py
+│   ├── turnos_semana.py
+│   ├── visao_mensal.py
+│   └── week_summary.py
+├── requirements.txt
+├── scripts
+│   ├── __init__.py
+│   ├── create_db.py
+│   ├── report_events.py
+│   ├── reset_events.py
+│   ├── seed_all.py
+│   ├── seed_areas_periods.py
+│   ├── seed_calendar_events.py
+│   ├── seed_holidays.py
+│   ├── seed_shift_templates.py
+│   └── turnos_base.csv
+├── services
+│   ├── gravar_turnos.py
+│   └── tabela_turnos.py
+└── utils
+    └── helpers.py
+
+10 directories, 50 files
